@@ -1,0 +1,22 @@
+# Dataset construction, evaluation and analysis (CPU only, no GPU needed).
+# These are the exact dependencies used to produce the released dataset and
+# the benchmark results for the CPU-feasible methods.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+biopython>=1.83
+gemmi>=0.6
+requests>=2.31
+
+# ---------------------------------------------------------------------------
+# Optional, for the external methods in src/methods/external/.  Each is only
+# needed to run that one method; none is required to rebuild the dataset or to
+# score predictions.
+#
+#   MODELLER   conda install -c salilab modeller   (academic licence key)
+#   FoldX      https://foldxsuite.crg.eu/          (academic licence)
+#   AlphaFold3 https://github.com/google-deepmind/alphafold3
+#              (model parameters require a separate request to DeepMind)
+#   OpenMM MD  conda install -c conda-forge openmm pdbfixer
+# ---------------------------------------------------------------------------
