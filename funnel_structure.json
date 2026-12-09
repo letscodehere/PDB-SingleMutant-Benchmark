@@ -1,0 +1,8 @@
+{
+  "pass": 10040,
+  "G2_site_not_modelled": 778,
+  "G4_incomplete_sidechain_mut": 77,
+  "G5_low_coverage": 308,
+  "G4_incomplete_sidechain_wt": 146,
+  "G3_identity_mismatch": 34
+}

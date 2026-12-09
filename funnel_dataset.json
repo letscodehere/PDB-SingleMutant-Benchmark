@@ -1,0 +1,12 @@
+{
+  "entries_considered": 89945,
+  "entities_considered": 345499,
+  "f1_sequence_ok": 301517,
+  "f2_xray": 125054,
+  "f3_resolution_rfree": 70389,
+  "f4_single_uniprot": 67614,
+  "f5_hamming1_sequence_pairs": 15394,
+  "f6_same_uniprot": 14815,
+  "f7_wt_assigned": 11465,
+  "f7_distinct_entries": 11383
+}

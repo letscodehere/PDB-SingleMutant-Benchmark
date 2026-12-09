@@ -1,0 +1,720 @@
+{
+  "study1_reproducibility_floor": {
+    "n_replicate_pairs": 699,
+    "n_mutation_pairs": 9022,
+    "ca_rmsd": {
+      "label": "global CA RMSD (A)",
+      "replicate": {
+        "value": 0.354,
+        "ci_lo": 0.325,
+        "ci_hi": 0.387
+      },
+      "mutation": {
+        "value": 0.375,
+        "ci_lo": 0.366,
+        "ci_hi": 0.383
+      }
+    },
+    "tm_score": {
+      "label": "TM-score",
+      "replicate": {
+        "value": 0.996,
+        "ci_lo": 0.996,
+        "ci_hi": 0.997
+      },
+      "mutation": {
+        "value": 0.996,
+        "ci_lo": 0.996,
+        "ci_hi": 0.996
+      }
+    },
+    "lddt_pair": {
+      "label": "all-atom lDDT",
+      "replicate": {
+        "value": 0.965,
+        "ci_lo": 0.962,
+        "ci_hi": 0.968
+      },
+      "mutation": {
+        "value": 0.962,
+        "ci_lo": 0.961,
+        "ci_hi": 0.963
+      }
+    },
+    "replicate_sidechain_rmsd": {
+      "value": 0.315,
+      "ci_lo": 0.302,
+      "ci_hi": 0.33
+    },
+    "replicate_chi1_agreement_within_40deg": {
+      "value": 0.918,
+      "ci_lo": 0.909,
+      "ci_hi": 0.927
+    },
+    "n_replicate_sites": 3490
+  },
+  "study2_mutation_signal": {
+    "n_matched": 699,
+    "matching": "1:1 nearest neighbour on log chain length and worst resolution, without replacement",
+    "balance": {
+      "median_len_mutation": 277.0,
+      "median_len_replicate": 276.0,
+      "median_res_mutation": 2.04,
+      "median_res_replicate": 2.03
+    },
+    "metrics": [
+      {
+        "metric": "ca_rmsd",
+        "label": "global CA RMSD (A)",
+        "auc": 0.4941,
+        "p": 0.7013897743878645,
+        "n_mutation": 699,
+        "n_replicate": 699,
+        "interpretation": "no mutation signal"
+      },
+      {
+        "metric": "tm_score",
+        "label": "TM-score",
+        "auc": 0.5136,
+        "p": 0.37696097709950493,
+        "n_mutation": 699,
+        "n_replicate": 699,
+        "interpretation": "no mutation signal"
+      },
+      {
+        "metric": "lddt_pair",
+        "label": "all-atom lDDT",
+        "auc": 0.5276,
+        "p": 0.07419736216087754,
+        "n_mutation": 699,
+        "n_replicate": 699,
+        "interpretation": "no mutation signal"
+      },
+      {
+        "metric": "local_bb_rmsd_global_frame",
+        "label": "local backbone RMSD (8 A shell)",
+        "auc": NaN,
+        "p": NaN,
+        "n_mutation": 699,
+        "n_replicate": 0,
+        "interpretation": "no replicate counterpart"
+      }
+    ]
+  },
+  "study3_crystallographic_context": {
+    "strict": {
+      "definition": "strict (matched ligands, >=95% coverage)",
+      "n_yes": 1369,
+      "n_no": 7653,
+      "ca_rmsd_yes": {
+        "value": 0.269,
+        "ci_lo": 0.258,
+        "ci_hi": 0.281
+      },
+      "ca_rmsd_no": {
+        "value": 0.4,
+        "ci_lo": 0.389,
+        "ci_hi": 0.411
+      },
+      "local_bb_yes": {
+        "value": 0.258,
+        "ci_lo": 0.242,
+        "ci_hi": 0.271
+      },
+      "local_bb_no": {
+        "value": 0.337,
+        "ci_lo": 0.329,
+        "ci_hi": 0.346
+      }
+    },
+    "ligand_match": {
+      "definition": "matched ligand composition",
+      "n_yes": 2033,
+      "n_no": 6989,
+      "ca_rmsd_yes": {
+        "value": 0.274,
+        "ci_lo": 0.265,
+        "ci_hi": 0.283
+      },
+      "ca_rmsd_no": {
+        "value": 0.415,
+        "ci_lo": 0.402,
+        "ci_hi": 0.424
+      },
+      "local_bb_yes": {
+        "value": 0.259,
+        "ci_lo": 0.247,
+        "ci_hi": 0.269
+      },
+      "local_bb_no": {
+        "value": 0.347,
+        "ci_lo": 0.335,
+        "ci_hi": 0.355
+      }
+    },
+    "by_resolution": [
+      {
+        "resolution_bin": "0-1.5",
+        "n_mutation": 1400,
+        "mutation_ca_rmsd": 0.2866,
+        "mutation_ci_lo": 0.274,
+        "mutation_ci_hi": 0.3086,
+        "n_replicate": 76,
+        "replicate_ca_rmsd": 0.2188
+      },
+      {
+        "resolution_bin": "1.5-1.8",
+        "n_mutation": 2355,
+        "mutation_ca_rmsd": 0.3343,
+        "mutation_ci_lo": 0.3163,
+        "mutation_ci_hi": 0.3516,
+        "n_replicate": 107,
+        "replicate_ca_rmsd": 0.3009
+      },
+      {
+        "resolution_bin": "1.8-2.1",
+        "n_mutation": 2887,
+        "mutation_ca_rmsd": 0.3797,
+        "mutation_ci_lo": 0.3685,
+        "mutation_ci_hi": 0.3955,
+        "n_replicate": 228,
+        "replicate_ca_rmsd": 0.3341
+      },
+      {
+        "resolution_bin": "2.1-2.5",
+        "n_mutation": 2380,
+        "mutation_ca_rmsd": 0.4642,
+        "mutation_ci_lo": 0.443,
+        "mutation_ci_hi": 0.4855,
+        "n_replicate": 288,
+        "replicate_ca_rmsd": 0.4251
+      }
+    ]
+  },
+  "study4_backbone_response": {
+    "replicate_ca_rmsd_p95": 1.9075,
+    "definition": "a mutation pair is counted as having moved if its global CA RMSD exceeds the 95th percentile of replicate pairs, i.e. further than 95% of same-protein redeterminations",
+    "fraction_of_mutation_pairs_above_floor": 0.0507,
+    "n_mutation_pairs": 9022
+  },
+  "study5_methods_vs_floor": {
+    "replicate_sidechain_floor": {
+      "value": 0.315,
+      "ci_lo": 0.303,
+      "ci_hi": 0.33
+    },
+    "n_replicate_sites": 3490,
+    "n_matched_pairs": 671,
+    "subset": "matched subset: pairs where every fully evaluated predictive method built a complete side chain, excluding Gly/Ala targets",
+    "floor_caveat": "the floor is measured between two determinations of the SAME residue, so it is the accuracy limit imposed by experimental reproducibility, not a score any method should be expected to reach",
+    "methods": [
+      {
+        "method": "graft_bbdep",
+        "n": 671,
+        "site_sc_rmsd_median": 1.8084,
+        "ci_lo": 1.7208,
+        "ci_hi": 1.8916,
+        "ratio_to_floor": 5.743,
+        "auc_vs_floor": 0.8658,
+        "p_vs_floor": 1.6311119461927572e-198,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "graft_modal",
+        "n": 671,
+        "site_sc_rmsd_median": 1.8117,
+        "ci_lo": 1.7125,
+        "ci_hi": 1.902,
+        "ratio_to_floor": 5.753,
+        "auc_vs_floor": 0.8659,
+        "p_vs_floor": 1.4226345375383267e-198,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "graft_wt_chi",
+        "n": 671,
+        "site_sc_rmsd_median": 1.5243,
+        "ci_lo": 1.4478,
+        "ci_hi": 1.6313,
+        "ratio_to_floor": 4.841,
+        "auc_vs_floor": 0.8348,
+        "p_vs_floor": 1.2603876357401265e-166,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "md_min",
+        "n": 60,
+        "site_sc_rmsd_median": 1.4243,
+        "ci_lo": 1.0524,
+        "ci_hi": 1.6794,
+        "ratio_to_floor": 4.523,
+        "auc_vs_floor": 0.7879,
+        "p_vs_floor": 1.8952480053579198e-14,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "md_relax",
+        "n": 15,
+        "site_sc_rmsd_median": 1.4343,
+        "ci_lo": 0.9758,
+        "ci_hi": 2.0846,
+        "ratio_to_floor": 4.555,
+        "auc_vs_floor": 0.8258,
+        "p_vs_floor": 1.2966844752784133e-05,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "oracle_rotamer",
+        "n": 671,
+        "site_sc_rmsd_median": 0.5545,
+        "ci_lo": 0.5135,
+        "ci_hi": 0.6192,
+        "ratio_to_floor": 1.761,
+        "auc_vs_floor": 0.6576,
+        "p_vs_floor": 2.2616367035750355e-38,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "rotamer_repack",
+        "n": 671,
+        "site_sc_rmsd_median": 1.6185,
+        "ci_lo": 1.5122,
+        "ci_hi": 1.7074,
+        "ratio_to_floor": 5.14,
+        "auc_vs_floor": 0.8436,
+        "p_vs_floor": 2.2047898686203556e-175,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "rotamer_scan",
+        "n": 671,
+        "site_sc_rmsd_median": 1.6185,
+        "ci_lo": 1.5122,
+        "ci_hi": 1.7075,
+        "ratio_to_floor": 5.14,
+        "auc_vs_floor": 0.8436,
+        "p_vs_floor": 2.2113607433918598e-175,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "rotamer_scan_bb",
+        "n": 671,
+        "site_sc_rmsd_median": 1.5984,
+        "ci_lo": 1.4892,
+        "ci_hi": 1.6802,
+        "ratio_to_floor": 5.076,
+        "auc_vs_floor": 0.8411,
+        "p_vs_floor": 7.542061031754727e-173,
+        "at_or_below_floor": false
+      },
+      {
+        "method": "rotamer_scan_solv",
+        "n": 671,
+        "site_sc_rmsd_median": 1.7648,
+        "ci_lo": 1.6668,
+        "ci_hi": 1.8932,
+        "ratio_to_floor": 5.604,
+        "auc_vs_floor": 0.8539,
+        "p_vs_floor": 7.184575766576678e-186,
+        "at_or_below_floor": false
+      }
+    ]
+  },
+  "study6_backbone_conditioning": {
+    "ablation": "each pair differs in exactly one term of the scoring function: a backbone-conditioned rotamer prior, or an atom-level solvation term; everything else is identical",
+    "subset": "matched subset, Gly/Ala targets excluded",
+    "comparisons": [
+      {
+        "baseline": "graft_modal",
+        "conditioned": "graft_bbdep",
+        "n_pairs": 671,
+        "baseline_median": 1.8117,
+        "conditioned_median": 1.8084,
+        "median_change": 0.0,
+        "mean_change": -0.0153,
+        "shift_estimate": 0.0,
+        "median_shift": -0.0033,
+        "fraction_improved": 0.0581,
+        "fraction_worsened": 0.0522,
+        "fraction_identical": 0.8897,
+        "wilcoxon_p": 0.7798947143462555,
+        "baseline_chi1_within_40deg": 0.4814,
+        "conditioned_chi1_within_40deg": 0.4844,
+        "by_secondary_structure": {
+          "H": {
+            "n": 302,
+            "baseline_median": 1.7683,
+            "conditioned_median": 1.81
+          },
+          "E": {
+            "n": 290,
+            "baseline_median": 1.8815,
+            "conditioned_median": 1.8815
+          },
+          "C": {
+            "n": 79,
+            "baseline_median": 1.5566,
+            "conditioned_median": 1.5243
+          }
+        }
+      },
+      {
+        "baseline": "rotamer_scan",
+        "conditioned": "rotamer_scan_bb",
+        "n_pairs": 671,
+        "baseline_median": 1.6185,
+        "conditioned_median": 1.5984,
+        "median_change": 0.0,
+        "mean_change": -0.0358,
+        "shift_estimate": 0.0,
+        "median_shift": -0.0201,
+        "fraction_improved": 0.0745,
+        "fraction_worsened": 0.0715,
+        "fraction_identical": 0.8539,
+        "wilcoxon_p": 0.8371321659041351,
+        "baseline_chi1_within_40deg": 0.5618,
+        "conditioned_chi1_within_40deg": 0.5708,
+        "by_secondary_structure": {
+          "H": {
+            "n": 302,
+            "baseline_median": 1.6812,
+            "conditioned_median": 1.6209
+          },
+          "E": {
+            "n": 290,
+            "baseline_median": 1.6191,
+            "conditioned_median": 1.5989
+          },
+          "C": {
+            "n": 79,
+            "baseline_median": 1.3245,
+            "conditioned_median": 1.4751
+          }
+        }
+      },
+      {
+        "baseline": "rotamer_scan",
+        "conditioned": "rotamer_scan_solv",
+        "n_pairs": 671,
+        "baseline_median": 1.6185,
+        "conditioned_median": 1.7648,
+        "median_change": 0.0,
+        "mean_change": 0.1044,
+        "shift_estimate": 0.0439,
+        "median_shift": 0.1463,
+        "fraction_improved": 0.3875,
+        "fraction_worsened": 0.4963,
+        "fraction_identical": 0.1162,
+        "wilcoxon_p": 0.004494546001859121,
+        "baseline_chi1_within_40deg": 0.5618,
+        "conditioned_chi1_within_40deg": 0.5306,
+        "by_secondary_structure": {
+          "H": {
+            "n": 302,
+            "baseline_median": 1.6812,
+            "conditioned_median": 1.8076
+          },
+          "E": {
+            "n": 290,
+            "baseline_median": 1.6191,
+            "conditioned_median": 1.6793
+          },
+          "C": {
+            "n": 79,
+            "baseline_median": 1.3245,
+            "conditioned_median": 1.721
+          }
+        }
+      }
+    ]
+  },
+  "study7_error_decomposition": {
+    "definition": "each method's mutated side-chain RMSD split by whether its chi1 fell within 40 degrees of the experimental mutant; the replicate sites are split the same way",
+    "subset": "matched subset, Gly/Ala targets excluded",
+    "decomposition": "mean error above the experimental floor split into well selection, choice within the well, and the residual limit of the template representation; the three terms sum to the gap",
+    "experimental_floor_mean": 0.7013,
+    "methods": [
+      {
+        "method": "graft_bbdep",
+        "n_chi1_within_40deg": 325,
+        "n_chi1_outside": 346,
+        "rmsd_when_chi1_correct": 1.1179,
+        "ci_lo_correct": 0.9844,
+        "ci_hi_correct": 1.2415,
+        "rmsd_when_chi1_wrong": 2.5453,
+        "ci_lo_wrong": 2.3335,
+        "ci_hi_wrong": 2.676,
+        "penalty_for_wrong_well": 1.4274,
+        "hit_rate": 0.4844,
+        "mean_correct": 1.4639,
+        "mean_wrong": 3.0492,
+        "mean_rmsd": 2.2813,
+        "gap_above_floor": 1.58,
+        "term_well_selection": 0.678,
+        "term_within_well": 0.5634,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.4291,
+        "share_within_well": 0.3566,
+        "share_representation": 0.2143
+      },
+      {
+        "method": "graft_modal",
+        "n_chi1_within_40deg": 323,
+        "n_chi1_outside": 348,
+        "rmsd_when_chi1_correct": 1.094,
+        "ci_lo_correct": 0.9824,
+        "ci_hi_correct": 1.2232,
+        "rmsd_when_chi1_wrong": 2.5091,
+        "ci_lo_wrong": 2.3153,
+        "ci_hi_wrong": 2.6688,
+        "penalty_for_wrong_well": 1.4151,
+        "hit_rate": 0.4814,
+        "mean_correct": 1.436,
+        "mean_wrong": 3.0955,
+        "mean_rmsd": 2.2966,
+        "gap_above_floor": 1.5953,
+        "term_well_selection": 0.7147,
+        "term_within_well": 0.542,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.448,
+        "share_within_well": 0.3398,
+        "share_representation": 0.2122
+      },
+      {
+        "method": "graft_wt_chi",
+        "n_chi1_within_40deg": 422,
+        "n_chi1_outside": 249,
+        "rmsd_when_chi1_correct": 1.0067,
+        "ci_lo_correct": 0.8742,
+        "ci_hi_correct": 1.0954,
+        "rmsd_when_chi1_wrong": 2.2687,
+        "ci_lo_wrong": 2.1703,
+        "ci_hi_wrong": 2.3959,
+        "penalty_for_wrong_well": 1.262,
+        "hit_rate": 0.6289,
+        "mean_correct": 1.3645,
+        "mean_wrong": 2.999,
+        "mean_rmsd": 1.9711,
+        "gap_above_floor": 1.2697,
+        "term_well_selection": 0.4629,
+        "term_within_well": 0.4683,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.3646,
+        "share_within_well": 0.3688,
+        "share_representation": 0.2666
+      },
+      {
+        "method": "md_min",
+        "n_chi1_within_40deg": 33,
+        "n_chi1_outside": 27,
+        "rmsd_when_chi1_correct": 0.6766,
+        "ci_lo_correct": 0.4125,
+        "ci_hi_correct": 1.2042,
+        "rmsd_when_chi1_wrong": 1.7871,
+        "ci_lo_wrong": 1.6682,
+        "ci_hi_wrong": 2.0563,
+        "penalty_for_wrong_well": 1.1105,
+        "hit_rate": 0.55,
+        "mean_correct": 1.2745,
+        "mean_wrong": 1.942,
+        "mean_rmsd": 1.5749,
+        "gap_above_floor": 0.8736,
+        "term_well_selection": 0.2417,
+        "term_within_well": 0.2933,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.2767,
+        "share_within_well": 0.3358,
+        "share_representation": 0.3875
+      },
+      {
+        "method": "oracle_rotamer",
+        "n_chi1_within_40deg": 612,
+        "n_chi1_outside": 59,
+        "rmsd_when_chi1_correct": 0.5073,
+        "ci_lo_correct": 0.4753,
+        "ci_hi_correct": 0.5462,
+        "rmsd_when_chi1_wrong": 2.1235,
+        "ci_lo_wrong": 1.7774,
+        "ci_hi_wrong": 3.2523,
+        "penalty_for_wrong_well": 1.6161,
+        "hit_rate": 0.9121,
+        "mean_correct": 0.7624,
+        "mean_wrong": 3.9189,
+        "mean_rmsd": 1.0399,
+        "gap_above_floor": 0.3385,
+        "term_well_selection": 0.0,
+        "term_within_well": 0.0,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.0,
+        "share_within_well": 0.0,
+        "share_representation": 1.0
+      },
+      {
+        "method": "rotamer_repack",
+        "n_chi1_within_40deg": 377,
+        "n_chi1_outside": 294,
+        "rmsd_when_chi1_correct": 0.9959,
+        "ci_lo_correct": 0.9231,
+        "ci_hi_correct": 1.1232,
+        "rmsd_when_chi1_wrong": 2.2376,
+        "ci_lo_wrong": 2.1258,
+        "ci_hi_wrong": 2.4226,
+        "penalty_for_wrong_well": 1.2417,
+        "hit_rate": 0.5618,
+        "mean_correct": 1.363,
+        "mean_wrong": 2.8705,
+        "mean_rmsd": 2.0236,
+        "gap_above_floor": 1.3223,
+        "term_well_selection": 0.5281,
+        "term_within_well": 0.4557,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.3994,
+        "share_within_well": 0.3446,
+        "share_representation": 0.256
+      },
+      {
+        "method": "rotamer_scan",
+        "n_chi1_within_40deg": 377,
+        "n_chi1_outside": 294,
+        "rmsd_when_chi1_correct": 0.9959,
+        "ci_lo_correct": 0.9231,
+        "ci_hi_correct": 1.1232,
+        "rmsd_when_chi1_wrong": 2.2376,
+        "ci_lo_wrong": 2.1159,
+        "ci_hi_wrong": 2.4082,
+        "penalty_for_wrong_well": 1.2417,
+        "hit_rate": 0.5618,
+        "mean_correct": 1.363,
+        "mean_wrong": 2.8705,
+        "mean_rmsd": 2.0236,
+        "gap_above_floor": 1.3223,
+        "term_well_selection": 0.5281,
+        "term_within_well": 0.4557,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.3994,
+        "share_within_well": 0.3446,
+        "share_representation": 0.256
+      },
+      {
+        "method": "rotamer_scan_bb",
+        "n_chi1_within_40deg": 383,
+        "n_chi1_outside": 288,
+        "rmsd_when_chi1_correct": 0.9959,
+        "ci_lo_correct": 0.9445,
+        "ci_hi_correct": 1.0896,
+        "rmsd_when_chi1_wrong": 2.2344,
+        "ci_lo_wrong": 2.0747,
+        "ci_hi_wrong": 2.4296,
+        "penalty_for_wrong_well": 1.2385,
+        "hit_rate": 0.5708,
+        "mean_correct": 1.3801,
+        "mean_wrong": 2.7958,
+        "mean_rmsd": 1.9877,
+        "gap_above_floor": 1.2864,
+        "term_well_selection": 0.4832,
+        "term_within_well": 0.4647,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.3756,
+        "share_within_well": 0.3612,
+        "share_representation": 0.2632
+      },
+      {
+        "method": "rotamer_scan_solv",
+        "n_chi1_within_40deg": 356,
+        "n_chi1_outside": 315,
+        "rmsd_when_chi1_correct": 1.0051,
+        "ci_lo_correct": 0.8909,
+        "ci_hi_correct": 1.131,
+        "rmsd_when_chi1_wrong": 2.2602,
+        "ci_lo_wrong": 2.1684,
+        "ci_hi_wrong": 2.4119,
+        "penalty_for_wrong_well": 1.2551,
+        "hit_rate": 0.5306,
+        "mean_correct": 1.3867,
+        "mean_wrong": 2.9657,
+        "mean_rmsd": 2.1279,
+        "gap_above_floor": 1.4266,
+        "term_well_selection": 0.6024,
+        "term_within_well": 0.4856,
+        "term_representation": 0.3385,
+        "share_well_selection": 0.4223,
+        "share_within_well": 0.3404,
+        "share_representation": 0.2373
+      }
+    ],
+    "experimental_floor": {
+      "n_sites_chi1_agree": 3203,
+      "n_sites_chi1_disagree": 287,
+      "floor_when_chi1_agrees": {
+        "value": 0.282,
+        "ci_lo": 0.272,
+        "ci_hi": 0.294
+      },
+      "floor_when_chi1_disagrees": {
+        "value": 1.979,
+        "ci_lo": 1.874,
+        "ci_hi": 2.111
+      }
+    }
+  },
+  "study8_backbone_motion": {
+    "definition": "motion = CA RMSD between the prediction and the wild-type input; target = CA RMSD between the experimental mutant and the wild type; a prediction helped if it is closer to the mutant than the wild type is",
+    "methods": [
+      {
+        "method": "md_min",
+        "n_pairs": 130,
+        "motion": {
+          "value": 0.13,
+          "ci_lo": 0.126,
+          "ci_hi": 0.133
+        },
+        "target": {
+          "value": 0.382,
+          "ci_lo": 0.336,
+          "ci_hi": 0.455
+        },
+        "error_after_motion": {
+          "value": 0.399,
+          "ci_lo": 0.349,
+          "ci_hi": 0.474
+        },
+        "local_motion": {
+          "value": 0.147,
+          "ci_lo": 0.143,
+          "ci_hi": 0.156
+        },
+        "fraction_closer_than_wild_type": 0.1154,
+        "wilcoxon_p_vs_wild_type": 8.41469496060948e-20,
+        "motion_over_replicate_median": 0.368
+      },
+      {
+        "method": "md_relax",
+        "n_pairs": 29,
+        "motion": {
+          "value": 0.211,
+          "ci_lo": 0.198,
+          "ci_hi": 0.213
+        },
+        "target": {
+          "value": 0.42,
+          "ci_lo": 0.27,
+          "ci_hi": 0.509
+        },
+        "error_after_motion": {
+          "value": 0.462,
+          "ci_lo": 0.325,
+          "ci_hi": 0.537
+        },
+        "local_motion": {
+          "value": 0.208,
+          "ci_lo": 0.194,
+          "ci_hi": 0.226
+        },
+        "fraction_closer_than_wild_type": 0.0345,
+        "wilcoxon_p_vs_wild_type": 7.450580596923828e-09,
+        "motion_over_replicate_median": 0.596
+      }
+    ],
+    "replicate_ca_rmsd_median": 0.354
+  }
+}

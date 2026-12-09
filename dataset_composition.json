@@ -1,0 +1,16 @@
+{
+  "pairs_passing_qc": 10040,
+  "pairs_after_dedup": 9022,
+  "proteins": 3647,
+  "dev_pairs": 2717,
+  "dev_proteins": 1094,
+  "test_pairs": 6305,
+  "test_proteins": 2553,
+  "benchmark_test_pairs": 1500,
+  "benchmark_test_proteins": 1409,
+  "benchmark_dev_pairs": 2460,
+  "strict_fraction_full": 0.15174019064508978,
+  "max_per_protein": 10,
+  "dev_fraction_of_proteins": 0.3,
+  "seed": 20260207
+}
