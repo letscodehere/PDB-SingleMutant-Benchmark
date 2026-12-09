@@ -1,0 +1,1510 @@
+{
+"ARG|C|0|0": {
+"population": 6,
+"prior": 0.0050335570469798654
+},
+"ARG|C|0|1": {
+"population": 51,
+"prior": 0.04278523489932886
+},
+"ARG|C|0|2": {
+"population": 3,
+"prior": 0.0025167785234899327
+},
+"ARG|C|1|0": {
+"population": 38,
+"prior": 0.031879194630872486
+},
+"ARG|C|1|1": {
+"population": 129,
+"prior": 0.10822147651006711
+},
+"ARG|C|1|2": {
+"population": 7,
+"prior": 0.00587248322147651
+},
+"ARG|C|2|-1": {
+"population": 3,
+"prior": 0.0025167785234899327
+},
+"ARG|C|2|0": {
+"population": 35,
+"prior": 0.02936241610738255
+},
+"ARG|C|2|1": {
+"population": 675,
+"prior": 0.5662751677852349
+},
+"ARG|C|2|2": {
+"population": 243,
+"prior": 0.20385906040268456
+},
+"ARG|E|0|0": {
+"population": 38,
+"prior": 0.005089740155371015
+},
+"ARG|E|0|1": {
+"population": 953,
+"prior": 0.12764532547548887
+},
+"ARG|E|0|2": {
+"population": 41,
+"prior": 0.005491561746584516
+},
+"ARG|E|1|0": {
+"population": 256,
+"prior": 0.034288775783552106
+},
+"ARG|E|1|1": {
+"population": 2034,
+"prior": 0.27243503884275383
+},
+"ARG|E|1|2": {
+"population": 71,
+"prior": 0.009509777658719529
+},
+"ARG|E|2|-1": {
+"population": 10,
+"prior": 0.001339405304045004
+},
+"ARG|E|2|0": {
+"population": 142,
+"prior": 0.019019555317439058
+},
+"ARG|E|2|1": {
+"population": 2930,
+"prior": 0.39244575408518617
+},
+"ARG|E|2|2": {
+"population": 988,
+"prior": 0.13233324403964639
+},
+"ARG|H|0|0": {
+"population": 23,
+"prior": 0.0019046041735674064
+},
+"ARG|H|0|1": {
+"population": 707,
+"prior": 0.058545876117919844
+},
+"ARG|H|0|2": {
+"population": 15,
+"prior": 0.0012421331566743955
+},
+"ARG|H|1|-1": {
+"population": 9,
+"prior": 0.0007452798940046373
+},
+"ARG|H|1|0": {
+"population": 938,
+"prior": 0.07767472673070554
+},
+"ARG|H|1|1": {
+"population": 3375,
+"prior": 0.279479960251739
+},
+"ARG|H|1|2": {
+"population": 128,
+"prior": 0.010599536270288175
+},
+"ARG|H|2|-1": {
+"population": 13,
+"prior": 0.0010765154024511428
+},
+"ARG|H|2|0": {
+"population": 108,
+"prior": 0.008943358728055647
+},
+"ARG|H|2|1": {
+"population": 5539,
+"prior": 0.45867837032129843
+},
+"ARG|H|2|2": {
+"population": 1220,
+"prior": 0.10102683007618417
+},
+"ASN|C|0|0": {
+"population": 28,
+"prior": 0.009009009009009009
+},
+"ASN|C|0|1": {
+"population": 13,
+"prior": 0.004182754182754183
+},
+"ASN|C|0|2": {
+"population": 44,
+"prior": 0.014157014157014158
+},
+"ASN|C|1|0": {
+"population": 919,
+"prior": 0.2956885456885457
+},
+"ASN|C|1|1": {
+"population": 131,
+"prior": 0.042149292149292146
+},
+"ASN|C|1|2": {
+"population": 271,
+"prior": 0.0871943371943372
+},
+"ASN|C|2|0": {
+"population": 291,
+"prior": 0.09362934362934362
+},
+"ASN|C|2|1": {
+"population": 230,
+"prior": 0.074002574002574
+},
+"ASN|C|2|2": {
+"population": 1181,
+"prior": 0.37998712998712997
+},
+"ASN|E|0|0": {
+"population": 733,
+"prior": 0.12147828969174677
+},
+"ASN|E|0|1": {
+"population": 44,
+"prior": 0.007292011932383162
+},
+"ASN|E|0|2": {
+"population": 275,
+"prior": 0.045575074577394764
+},
+"ASN|E|1|0": {
+"population": 942,
+"prior": 0.1561153463705668
+},
+"ASN|E|1|1": {
+"population": 173,
+"prior": 0.02867086509777925
+},
+"ASN|E|1|2": {
+"population": 1610,
+"prior": 0.2668213457076566
+},
+"ASN|E|2|0": {
+"population": 369,
+"prior": 0.06115346370566788
+},
+"ASN|E|2|1": {
+"population": 271,
+"prior": 0.04491216440172357
+},
+"ASN|E|2|2": {
+"population": 1617,
+"prior": 0.2679814385150812
+},
+"ASN|H|0|0": {
+"population": 460,
+"prior": 0.05320994794679005
+},
+"ASN|H|0|1": {
+"population": 77,
+"prior": 0.008906882591093117
+},
+"ASN|H|0|2": {
+"population": 802,
+"prior": 0.09277038750722962
+},
+"ASN|H|1|0": {
+"population": 898,
+"prior": 0.10387507229612493
+},
+"ASN|H|1|1": {
+"population": 127,
+"prior": 0.014690572585309427
+},
+"ASN|H|1|2": {
+"population": 342,
+"prior": 0.03956043956043956
+},
+"ASN|H|2|0": {
+"population": 716,
+"prior": 0.08282244071717756
+},
+"ASN|H|2|1": {
+"population": 641,
+"prior": 0.0741469057258531
+},
+"ASN|H|2|2": {
+"population": 4580,
+"prior": 0.529786003470214
+},
+"ASP|C|0|0": {
+"population": 40,
+"prior": 0.015822784810126583
+},
+"ASP|C|0|2": {
+"population": 60,
+"prior": 0.023734177215189875
+},
+"ASP|C|1|0": {
+"population": 961,
+"prior": 0.38014240506329117
+},
+"ASP|C|1|2": {
+"population": 396,
+"prior": 0.15664556962025317
+},
+"ASP|C|2|0": {
+"population": 114,
+"prior": 0.04509493670886076
+},
+"ASP|C|2|2": {
+"population": 955,
+"prior": 0.37776898734177217
+},
+"ASP|E|0|0": {
+"population": 911,
+"prior": 0.10507497116493657
+},
+"ASP|E|0|2": {
+"population": 387,
+"prior": 0.04463667820069204
+},
+"ASP|E|1|0": {
+"population": 1917,
+"prior": 0.22110726643598616
+},
+"ASP|E|1|2": {
+"population": 2960,
+"prior": 0.3414071510957324
+},
+"ASP|E|2|0": {
+"population": 368,
+"prior": 0.04244521337946944
+},
+"ASP|E|2|2": {
+"population": 2126,
+"prior": 0.24521337946943483
+},
+"ASP|H|0|0": {
+"population": 1056,
+"prior": 0.0782686036169582
+},
+"ASP|H|0|2": {
+"population": 1693,
+"prior": 0.12548176697302105
+},
+"ASP|H|1|0": {
+"population": 1482,
+"prior": 0.10984286984879929
+},
+"ASP|H|1|2": {
+"population": 230,
+"prior": 0.017047139045360215
+},
+"ASP|H|2|0": {
+"population": 1040,
+"prior": 0.07708271568336793
+},
+"ASP|H|2|2": {
+"population": 7989,
+"prior": 0.5921286688407945
+},
+"CYS|C|0|-1": {
+"population": 48,
+"prior": 0.11594202898550725
+},
+"CYS|C|1|-1": {
+"population": 117,
+"prior": 0.2826086956521739
+},
+"CYS|C|2|-1": {
+"population": 249,
+"prior": 0.6014492753623188
+},
+"CYS|E|0|-1": {
+"population": 570,
+"prior": 0.20357142857142857
+},
+"CYS|E|1|-1": {
+"population": 1089,
+"prior": 0.3889285714285714
+},
+"CYS|E|2|-1": {
+"population": 1141,
+"prior": 0.4075
+},
+"CYS|H|0|-1": {
+"population": 347,
+"prior": 0.14309278350515464
+},
+"CYS|H|1|-1": {
+"population": 363,
+"prior": 0.14969072164948455
+},
+"CYS|H|2|-1": {
+"population": 1715,
+"prior": 0.7072164948453609
+},
+"GLN|C|0|1": {
+"population": 44,
+"prior": 0.05188679245283019
+},
+"GLN|C|0|2": {
+"population": 6,
+"prior": 0.007075471698113208
+},
+"GLN|C|1|0": {
+"population": 52,
+"prior": 0.06132075471698113
+},
+"GLN|C|1|1": {
+"population": 78,
+"prior": 0.09198113207547169
+},
+"GLN|C|1|2": {
+"population": 4,
+"prior": 0.0047169811320754715
+},
+"GLN|C|2|0": {
+"population": 47,
+"prior": 0.055424528301886794
+},
+"GLN|C|2|1": {
+"population": 357,
+"prior": 0.4209905660377358
+},
+"GLN|C|2|2": {
+"population": 257,
+"prior": 0.30306603773584906
+},
+"GLN|E|0|-1": {
+"population": 4,
+"prior": 0.0007993605115907274
+},
+"GLN|E|0|0": {
+"population": 38,
+"prior": 0.007593924860111911
+},
+"GLN|E|0|1": {
+"population": 471,
+"prior": 0.09412470023980815
+},
+"GLN|E|0|2": {
+"population": 61,
+"prior": 0.012190247801758593
+},
+"GLN|E|1|0": {
+"population": 424,
+"prior": 0.08473221422861711
+},
+"GLN|E|1|1": {
+"population": 1248,
+"prior": 0.24940047961630696
+},
+"GLN|E|1|2": {
+"population": 60,
+"prior": 0.011990407673860911
+},
+"GLN|E|2|-1": {
+"population": 3,
+"prior": 0.0005995203836930455
+},
+"GLN|E|2|0": {
+"population": 159,
+"prior": 0.03177458033573141
+},
+"GLN|E|2|1": {
+"population": 1529,
+"prior": 0.3055555555555556
+},
+"GLN|E|2|2": {
+"population": 1007,
+"prior": 0.20123900879296563
+},
+"GLN|H|0|0": {
+"population": 62,
+"prior": 0.006727430555555556
+},
+"GLN|H|0|1": {
+"population": 318,
+"prior": 0.034505208333333336
+},
+"GLN|H|0|2": {
+"population": 154,
+"prior": 0.016710069444444444
+},
+"GLN|H|1|-1": {
+"population": 10,
+"prior": 0.0010850694444444445
+},
+"GLN|H|1|0": {
+"population": 1187,
+"prior": 0.12879774305555555
+},
+"GLN|H|1|1": {
+"population": 1411,
+"prior": 0.1531032986111111
+},
+"GLN|H|1|2": {
+"population": 148,
+"prior": 0.016059027777777776
+},
+"GLN|H|2|-1": {
+"population": 10,
+"prior": 0.0010850694444444445
+},
+"GLN|H|2|0": {
+"population": 400,
+"prior": 0.043402777777777776
+},
+"GLN|H|2|1": {
+"population": 3684,
+"prior": 0.3997395833333333
+},
+"GLN|H|2|2": {
+"population": 1830,
+"prior": 0.19856770833333334
+},
+"GLU|C|0|0": {
+"population": 45,
+"prior": 0.04072398190045249
+},
+"GLU|C|0|2": {
+"population": 32,
+"prior": 0.02895927601809955
+},
+"GLU|C|1|0": {
+"population": 102,
+"prior": 0.09230769230769231
+},
+"GLU|C|1|2": {
+"population": 106,
+"prior": 0.09592760180995476
+},
+"GLU|C|2|0": {
+"population": 356,
+"prior": 0.3221719457013575
+},
+"GLU|C|2|2": {
+"population": 461,
+"prior": 0.4171945701357466
+},
+"GLU|E|0|0": {
+"population": 480,
+"prior": 0.06247559547051933
+},
+"GLU|E|0|2": {
+"population": 388,
+"prior": 0.05050110633866979
+},
+"GLU|E|1|-1": {
+"population": 4,
+"prior": 0.0005206299622543278
+},
+"GLU|E|1|0": {
+"population": 1499,
+"prior": 0.1951060783548093
+},
+"GLU|E|1|2": {
+"population": 1367,
+"prior": 0.1779252896004165
+},
+"GLU|E|2|-1": {
+"population": 12,
+"prior": 0.0015618898867629833
+},
+"GLU|E|2|0": {
+"population": 1571,
+"prior": 0.2044774176753872
+},
+"GLU|E|2|2": {
+"population": 2360,
+"prior": 0.3071716777300534
+},
+"GLU|H|0|-1": {
+"population": 8,
+"prior": 0.0004580589750930432
+},
+"GLU|H|0|0": {
+"population": 619,
+"prior": 0.03544231319782422
+},
+"GLU|H|0|2": {
+"population": 779,
+"prior": 0.04460349269968508
+},
+"GLU|H|1|-1": {
+"population": 32,
+"prior": 0.0018322359003721729
+},
+"GLU|H|1|0": {
+"population": 3261,
+"prior": 0.18671628972230175
+},
+"GLU|H|1|2": {
+"population": 2297,
+"prior": 0.13152018322359005
+},
+"GLU|H|2|-1": {
+"population": 40,
+"prior": 0.002290294875465216
+},
+"GLU|H|2|0": {
+"population": 3809,
+"prior": 0.21809332951617522
+},
+"GLU|H|2|2": {
+"population": 6620,
+"prior": 0.37904380188949327
+},
+"HIS|C|0|0": {
+"population": 41,
+"prior": 0.045707915273132664
+},
+"HIS|C|0|2": {
+"population": 26,
+"prior": 0.028985507246376812
+},
+"HIS|C|1|0": {
+"population": 67,
+"prior": 0.07469342251950947
+},
+"HIS|C|1|1": {
+"population": 37,
+"prior": 0.04124860646599777
+},
+"HIS|C|1|2": {
+"population": 46,
+"prior": 0.05128205128205128
+},
+"HIS|C|2|0": {
+"population": 165,
+"prior": 0.18394648829431437
+},
+"HIS|C|2|1": {
+"population": 116,
+"prior": 0.12931995540691194
+},
+"HIS|C|2|2": {
+"population": 397,
+"prior": 0.44258639910813824
+},
+"HIS|E|0|0": {
+"population": 321,
+"prior": 0.07738669238187078
+},
+"HIS|E|0|1": {
+"population": 42,
+"prior": 0.010125361620057859
+},
+"HIS|E|0|2": {
+"population": 299,
+"prior": 0.07208293153326904
+},
+"HIS|E|1|0": {
+"population": 631,
+"prior": 0.1521215043394407
+},
+"HIS|E|1|1": {
+"population": 252,
+"prior": 0.06075216972034716
+},
+"HIS|E|1|2": {
+"population": 694,
+"prior": 0.16730954676952747
+},
+"HIS|E|2|0": {
+"population": 523,
+"prior": 0.12608486017357762
+},
+"HIS|E|2|1": {
+"population": 349,
+"prior": 0.08413693346190936
+},
+"HIS|E|2|2": {
+"population": 1037,
+"prior": 0.25
+},
+"HIS|H|0|0": {
+"population": 133,
+"prior": 0.02620173364854216
+},
+"HIS|H|0|1": {
+"population": 16,
+"prior": 0.0031520882584712374
+},
+"HIS|H|0|2": {
+"population": 411,
+"prior": 0.08096926713947991
+},
+"HIS|H|1|0": {
+"population": 963,
+"prior": 0.18971631205673758
+},
+"HIS|H|1|1": {
+"population": 213,
+"prior": 0.04196217494089834
+},
+"HIS|H|1|2": {
+"population": 509,
+"prior": 0.10027580772261624
+},
+"HIS|H|2|0": {
+"population": 692,
+"prior": 0.136327817178881
+},
+"HIS|H|2|1": {
+"population": 699,
+"prior": 0.13770685579196218
+},
+"HIS|H|2|2": {
+"population": 1440,
+"prior": 0.28368794326241137
+},
+"ILE|C|0|1": {
+"population": 53,
+"prior": 0.17096774193548386
+},
+"ILE|C|1|0": {
+"population": 9,
+"prior": 0.02903225806451613
+},
+"ILE|C|1|1": {
+"population": 16,
+"prior": 0.05161290322580645
+},
+"ILE|C|1|2": {
+"population": 4,
+"prior": 0.012903225806451613
+},
+"ILE|C|2|0": {
+"population": 10,
+"prior": 0.03225806451612903
+},
+"ILE|C|2|1": {
+"population": 144,
+"prior": 0.4645161290322581
+},
+"ILE|C|2|2": {
+"population": 72,
+"prior": 0.23225806451612904
+},
+"ILE|E|0|0": {
+"population": 84,
+"prior": 0.0069988335277453755
+},
+"ILE|E|0|1": {
+"population": 1486,
+"prior": 0.12381269788368605
+},
+"ILE|E|0|2": {
+"population": 14,
+"prior": 0.0011664722546242292
+},
+"ILE|E|1|0": {
+"population": 153,
+"prior": 0.012747875354107648
+},
+"ILE|E|1|1": {
+"population": 966,
+"prior": 0.08048658556907182
+},
+"ILE|E|1|2": {
+"population": 8,
+"prior": 0.0006665555740709882
+},
+"ILE|E|2|-1": {
+"population": 3,
+"prior": 0.00024995834027662057
+},
+"ILE|E|2|0": {
+"population": 300,
+"prior": 0.024995834027662055
+},
+"ILE|E|2|1": {
+"population": 6755,
+"prior": 0.5628228628561907
+},
+"ILE|E|2|2": {
+"population": 2231,
+"prior": 0.18588568571904682
+},
+"ILE|H|0|0": {
+"population": 77,
+"prior": 0.00726963746223565
+},
+"ILE|H|0|1": {
+"population": 1289,
+"prior": 0.12169561933534744
+},
+"ILE|H|0|2": {
+"population": 3,
+"prior": 0.00028323262839879157
+},
+"ILE|H|1|0": {
+"population": 551,
+"prior": 0.052020392749244714
+},
+"ILE|H|1|1": {
+"population": 513,
+"prior": 0.048432779456193356
+},
+"ILE|H|1|2": {
+"population": 21,
+"prior": 0.0019826283987915408
+},
+"ILE|H|2|0": {
+"population": 83,
+"prior": 0.007836102719033233
+},
+"ILE|H|2|1": {
+"population": 6484,
+"prior": 0.6121601208459214
+},
+"ILE|H|2|2": {
+"population": 1570,
+"prior": 0.1482250755287009
+},
+"LEU|C|0|0": {
+"population": 4,
+"prior": 0.0035398230088495575
+},
+"LEU|C|0|1": {
+"population": 5,
+"prior": 0.004424778761061947
+},
+"LEU|C|1|0": {
+"population": 202,
+"prior": 0.17876106194690267
+},
+"LEU|C|1|1": {
+"population": 23,
+"prior": 0.020353982300884955
+},
+"LEU|C|1|2": {
+"population": 5,
+"prior": 0.004424778761061947
+},
+"LEU|C|2|0": {
+"population": 65,
+"prior": 0.05752212389380531
+},
+"LEU|C|2|1": {
+"population": 808,
+"prior": 0.7150442477876107
+},
+"LEU|C|2|2": {
+"population": 17,
+"prior": 0.01504424778761062
+},
+"LEU|E|0|0": {
+"population": 192,
+"prior": 0.013590033975084938
+},
+"LEU|E|0|1": {
+"population": 94,
+"prior": 0.006653454133635334
+},
+"LEU|E|0|2": {
+"population": 8,
+"prior": 0.0005662514156285391
+},
+"LEU|E|1|0": {
+"population": 4495,
+"prior": 0.3181625141562854
+},
+"LEU|E|1|1": {
+"population": 569,
+"prior": 0.04027463193657984
+},
+"LEU|E|1|2": {
+"population": 79,
+"prior": 0.0055917327293318235
+},
+"LEU|E|2|0": {
+"population": 858,
+"prior": 0.06073046432616082
+},
+"LEU|E|2|1": {
+"population": 7687,
+"prior": 0.5440968289920725
+},
+"LEU|E|2|2": {
+"population": 143,
+"prior": 0.010121744054360136
+},
+"LEU|H|0|0": {
+"population": 98,
+"prior": 0.004421784054505257
+},
+"LEU|H|0|1": {
+"population": 27,
+"prior": 0.0012182466272616522
+},
+"LEU|H|0|2": {
+"population": 3,
+"prior": 0.00013536073636240582
+},
+"LEU|H|1|0": {
+"population": 6082,
+"prior": 0.2744213328520507
+},
+"LEU|H|1|1": {
+"population": 579,
+"prior": 0.02612462211794432
+},
+"LEU|H|1|2": {
+"population": 106,
+"prior": 0.004782746018138339
+},
+"LEU|H|2|-1": {
+"population": 3,
+"prior": 0.00013536073636240582
+},
+"LEU|H|2|0": {
+"population": 778,
+"prior": 0.03510355096331724
+},
+"LEU|H|2|1": {
+"population": 14277,
+"prior": 0.6441817443486892
+},
+"LEU|H|2|2": {
+"population": 208,
+"prior": 0.009385011054460136
+},
+"LYS|C|0|-1": {
+"population": 3,
+"prior": 0.002253944402704733
+},
+"LYS|C|0|1": {
+"population": 49,
+"prior": 0.03681442524417731
+},
+"LYS|C|0|2": {
+"population": 5,
+"prior": 0.003756574004507889
+},
+"LYS|C|1|0": {
+"population": 49,
+"prior": 0.03681442524417731
+},
+"LYS|C|1|1": {
+"population": 155,
+"prior": 0.11645379413974455
+},
+"LYS|C|1|2": {
+"population": 8,
+"prior": 0.006010518407212622
+},
+"LYS|C|2|-1": {
+"population": 4,
+"prior": 0.003005259203606311
+},
+"LYS|C|2|0": {
+"population": 51,
+"prior": 0.03831705484598046
+},
+"LYS|C|2|1": {
+"population": 737,
+"prior": 0.5537190082644629
+},
+"LYS|C|2|2": {
+"population": 266,
+"prior": 0.19984973703981967
+},
+"LYS|E|0|-1": {
+"population": 5,
+"prior": 0.0006358896095637797
+},
+"LYS|E|0|0": {
+"population": 20,
+"prior": 0.002543558438255119
+},
+"LYS|E|0|1": {
+"population": 711,
+"prior": 0.09042350247996948
+},
+"LYS|E|0|2": {
+"population": 14,
+"prior": 0.0017804909067785832
+},
+"LYS|E|1|-1": {
+"population": 17,
+"prior": 0.002162024672516851
+},
+"LYS|E|1|0": {
+"population": 420,
+"prior": 0.0534147272033575
+},
+"LYS|E|1|1": {
+"population": 2211,
+"prior": 0.2811903853491034
+},
+"LYS|E|1|2": {
+"population": 62,
+"prior": 0.007885031158590869
+},
+"LYS|E|2|-1": {
+"population": 33,
+"prior": 0.004196871423120946
+},
+"LYS|E|2|0": {
+"population": 125,
+"prior": 0.015897240239094494
+},
+"LYS|E|2|1": {
+"population": 3009,
+"prior": 0.38267836703548264
+},
+"LYS|E|2|2": {
+"population": 1236,
+"prior": 0.15719191148416634
+},
+"LYS|H|0|-1": {
+"population": 12,
+"prior": 0.0008983380745620602
+},
+"LYS|H|0|0": {
+"population": 26,
+"prior": 0.0019463991615511305
+},
+"LYS|H|0|1": {
+"population": 775,
+"prior": 0.058017667315466384
+},
+"LYS|H|0|2": {
+"population": 20,
+"prior": 0.0014972301242701003
+},
+"LYS|H|1|-1": {
+"population": 26,
+"prior": 0.0019463991615511305
+},
+"LYS|H|1|0": {
+"population": 896,
+"prior": 0.06707590956730049
+},
+"LYS|H|1|1": {
+"population": 3667,
+"prior": 0.2745171432849229
+},
+"LYS|H|1|2": {
+"population": 146,
+"prior": 0.010929779907171732
+},
+"LYS|H|2|-1": {
+"population": 77,
+"prior": 0.005764335978439886
+},
+"LYS|H|2|0": {
+"population": 185,
+"prior": 0.013849378649498428
+},
+"LYS|H|2|1": {
+"population": 5781,
+"prior": 0.4327743674202725
+},
+"LYS|H|2|2": {
+"population": 1747,
+"prior": 0.13078305135499327
+},
+"MET|C|0|0": {
+"population": 3,
+"prior": 0.0055248618784530384
+},
+"MET|C|0|1": {
+"population": 37,
+"prior": 0.06813996316758748
+},
+"MET|C|0|2": {
+"population": 3,
+"prior": 0.0055248618784530384
+},
+"MET|C|1|0": {
+"population": 54,
+"prior": 0.09944751381215469
+},
+"MET|C|1|1": {
+"population": 108,
+"prior": 0.19889502762430938
+},
+"MET|C|1|2": {
+"population": 3,
+"prior": 0.0055248618784530384
+},
+"MET|C|2|0": {
+"population": 9,
+"prior": 0.016574585635359115
+},
+"MET|C|2|1": {
+"population": 199,
+"prior": 0.3664825046040516
+},
+"MET|C|2|2": {
+"population": 127,
+"prior": 0.23388581952117865
+},
+"MET|E|0|0": {
+"population": 32,
+"prior": 0.009467455621301775
+},
+"MET|E|0|1": {
+"population": 369,
+"prior": 0.1091715976331361
+},
+"MET|E|0|2": {
+"population": 13,
+"prior": 0.0038461538461538464
+},
+"MET|E|1|0": {
+"population": 269,
+"prior": 0.07958579881656805
+},
+"MET|E|1|1": {
+"population": 792,
+"prior": 0.23431952662721894
+},
+"MET|E|1|2": {
+"population": 71,
+"prior": 0.021005917159763313
+},
+"MET|E|2|0": {
+"population": 37,
+"prior": 0.010946745562130178
+},
+"MET|E|2|1": {
+"population": 1228,
+"prior": 0.3633136094674556
+},
+"MET|E|2|2": {
+"population": 569,
+"prior": 0.1683431952662722
+},
+"MET|H|0|0": {
+"population": 19,
+"prior": 0.0037167449139280124
+},
+"MET|H|0|1": {
+"population": 166,
+"prior": 0.03247261345852895
+},
+"MET|H|0|2": {
+"population": 19,
+"prior": 0.0037167449139280124
+},
+"MET|H|1|0": {
+"population": 489,
+"prior": 0.09565727699530517
+},
+"MET|H|1|1": {
+"population": 681,
+"prior": 0.13321596244131456
+},
+"MET|H|1|2": {
+"population": 110,
+"prior": 0.021517996870109544
+},
+"MET|H|2|0": {
+"population": 29,
+"prior": 0.005672926447574335
+},
+"MET|H|2|1": {
+"population": 2114,
+"prior": 0.4135367762128325
+},
+"MET|H|2|2": {
+"population": 1485,
+"prior": 0.2904929577464789
+},
+"PHE|C|0|0": {
+"population": 11,
+"prior": 0.013033175355450236
+},
+"PHE|C|0|2": {
+"population": 27,
+"prior": 0.031990521327014215
+},
+"PHE|C|1|0": {
+"population": 130,
+"prior": 0.15402843601895735
+},
+"PHE|C|1|2": {
+"population": 33,
+"prior": 0.03909952606635071
+},
+"PHE|C|2|0": {
+"population": 128,
+"prior": 0.15165876777251186
+},
+"PHE|C|2|2": {
+"population": 515,
+"prior": 0.6101895734597157
+},
+"PHE|E|0|0": {
+"population": 592,
+"prior": 0.07411116675012519
+},
+"PHE|E|0|2": {
+"population": 813,
+"prior": 0.10177766649974962
+},
+"PHE|E|1|0": {
+"population": 1630,
+"prior": 0.20405608412618928
+},
+"PHE|E|1|2": {
+"population": 444,
+"prior": 0.05558337506259389
+},
+"PHE|E|2|0": {
+"population": 1862,
+"prior": 0.23309964947421133
+},
+"PHE|E|2|2": {
+"population": 2645,
+"prior": 0.33112168252378565
+},
+"PHE|H|0|0": {
+"population": 281,
+"prior": 0.0341807565989539
+},
+"PHE|H|0|2": {
+"population": 163,
+"prior": 0.019827271621457244
+},
+"PHE|H|1|0": {
+"population": 3187,
+"prior": 0.3876657340956088
+},
+"PHE|H|1|2": {
+"population": 621,
+"prior": 0.07553825568665612
+},
+"PHE|H|2|0": {
+"population": 809,
+"prior": 0.09840651988809147
+},
+"PHE|H|2|2": {
+"population": 3160,
+"prior": 0.38438146210923246
+},
+"PRO|C|0|0": {
+"population": 15,
+"prior": 0.021613832853025938
+},
+"PRO|C|0|2": {
+"population": 524,
+"prior": 0.7550432276657061
+},
+"PRO|C|2|0": {
+"population": 152,
+"prior": 0.21902017291066284
+},
+"PRO|C|2|2": {
+"population": 3,
+"prior": 0.004322766570605188
+},
+"PRO|E|0|0": {
+"population": 100,
+"prior": 0.009083477155054955
+},
+"PRO|E|0|2": {
+"population": 5541,
+"prior": 0.5033154691615951
+},
+"PRO|E|2|0": {
+"population": 5354,
+"prior": 0.4863293668816423
+},
+"PRO|E|2|2": {
+"population": 14,
+"prior": 0.0012716868017076937
+},
+"PRO|H|0|0": {
+"population": 38,
+"prior": 0.004450169809111137
+},
+"PRO|H|0|2": {
+"population": 3943,
+"prior": 0.46176367256118983
+},
+"PRO|H|2|0": {
+"population": 4533,
+"prior": 0.5308584143342312
+},
+"PRO|H|2|2": {
+"population": 25,
+"prior": 0.0029277432954678533
+},
+"SER|C|0|-1": {
+"population": 303,
+"prior": 0.21893063583815028
+},
+"SER|C|1|-1": {
+"population": 446,
+"prior": 0.3222543352601156
+},
+"SER|C|2|-1": {
+"population": 635,
+"prior": 0.4588150289017341
+},
+"SER|E|0|-1": {
+"population": 4581,
+"prior": 0.4178981937602627
+},
+"SER|E|1|-1": {
+"population": 3844,
+"prior": 0.35066593687283343
+},
+"SER|E|2|-1": {
+"population": 2537,
+"prior": 0.23143586936690386
+},
+"SER|H|0|-1": {
+"population": 6328,
+"prior": 0.523018431275312
+},
+"SER|H|1|-1": {
+"population": 1786,
+"prior": 0.14761550541367055
+},
+"SER|H|2|-1": {
+"population": 3985,
+"prior": 0.3293660633110174
+},
+"THR|C|0|-1": {
+"population": 338,
+"prior": 0.5504885993485342
+},
+"THR|C|1|-1": {
+"population": 61,
+"prior": 0.0993485342019544
+},
+"THR|C|2|-1": {
+"population": 215,
+"prior": 0.3501628664495114
+},
+"THR|E|0|-1": {
+"population": 5214,
+"prior": 0.45386490250696376
+},
+"THR|E|1|-1": {
+"population": 1693,
+"prior": 0.14737116991643454
+},
+"THR|E|2|-1": {
+"population": 4581,
+"prior": 0.3987639275766017
+},
+"THR|H|0|-1": {
+"population": 5680,
+"prior": 0.5214836577304444
+},
+"THR|H|1|-1": {
+"population": 226,
+"prior": 0.020749173705471906
+},
+"THR|H|2|-1": {
+"population": 4986,
+"prior": 0.4577671685640837
+},
+"TRP|C|0|0": {
+"population": 8,
+"prior": 0.02768166089965398
+},
+"TRP|C|0|2": {
+"population": 10,
+"prior": 0.03460207612456748
+},
+"TRP|C|1|0": {
+"population": 23,
+"prior": 0.07958477508650519
+},
+"TRP|C|1|1": {
+"population": 6,
+"prior": 0.020761245674740483
+},
+"TRP|C|1|2": {
+"population": 52,
+"prior": 0.17993079584775087
+},
+"TRP|C|2|0": {
+"population": 105,
+"prior": 0.3633217993079585
+},
+"TRP|C|2|1": {
+"population": 12,
+"prior": 0.04152249134948097
+},
+"TRP|C|2|2": {
+"population": 72,
+"prior": 0.2491349480968858
+},
+"TRP|E|0|0": {
+"population": 241,
+"prior": 0.08594864479315265
+},
+"TRP|E|0|2": {
+"population": 240,
+"prior": 0.08559201141226819
+},
+"TRP|E|1|0": {
+"population": 376,
+"prior": 0.1340941512125535
+},
+"TRP|E|1|1": {
+"population": 32,
+"prior": 0.011412268188302425
+},
+"TRP|E|1|2": {
+"population": 385,
+"prior": 0.13730385164051356
+},
+"TRP|E|2|0": {
+"population": 1145,
+"prior": 0.40834522111269617
+},
+"TRP|E|2|1": {
+"population": 36,
+"prior": 0.012838801711840228
+},
+"TRP|E|2|2": {
+"population": 348,
+"prior": 0.12410841654778887
+},
+"TRP|H|0|0": {
+"population": 118,
+"prior": 0.032832498608792435
+},
+"TRP|H|0|2": {
+"population": 478,
+"prior": 0.13299944351697274
+},
+"TRP|H|1|0": {
+"population": 722,
+"prior": 0.20089037284362826
+},
+"TRP|H|1|1": {
+"population": 83,
+"prior": 0.023094045631608235
+},
+"TRP|H|1|2": {
+"population": 593,
+"prior": 0.16499721758486366
+},
+"TRP|H|2|0": {
+"population": 983,
+"prior": 0.27351140790205897
+},
+"TRP|H|2|1": {
+"population": 144,
+"prior": 0.04006677796327212
+},
+"TRP|H|2|2": {
+"population": 472,
+"prior": 0.13132999443516974
+},
+"TYR|C|0|0": {
+"population": 17,
+"prior": 0.02288021534320323
+},
+"TYR|C|0|2": {
+"population": 20,
+"prior": 0.026917900403768506
+},
+"TYR|C|1|0": {
+"population": 116,
+"prior": 0.15612382234185734
+},
+"TYR|C|1|2": {
+"population": 39,
+"prior": 0.052489905787348586
+},
+"TYR|C|2|0": {
+"population": 102,
+"prior": 0.13728129205921938
+},
+"TYR|C|2|2": {
+"population": 449,
+"prior": 0.604306864064603
+},
+"TYR|E|0|0": {
+"population": 544,
+"prior": 0.07571329157967989
+},
+"TYR|E|0|2": {
+"population": 737,
+"prior": 0.10257480862908838
+},
+"TYR|E|1|0": {
+"population": 1729,
+"prior": 0.2406402226861517
+},
+"TYR|E|1|2": {
+"population": 360,
+"prior": 0.05010438413361169
+},
+"TYR|E|2|0": {
+"population": 1639,
+"prior": 0.22811412665274877
+},
+"TYR|E|2|2": {
+"population": 2176,
+"prior": 0.30285316631871956
+},
+"TYR|H|0|0": {
+"population": 297,
+"prior": 0.04146307413095072
+},
+"TYR|H|0|2": {
+"population": 170,
+"prior": 0.023733072734887617
+},
+"TYR|H|1|0": {
+"population": 2544,
+"prior": 0.35515845316208294
+},
+"TYR|H|1|2": {
+"population": 600,
+"prior": 0.08376378612313276
+},
+"TYR|H|2|0": {
+"population": 714,
+"prior": 0.099678905486528
+},
+"TYR|H|2|2": {
+"population": 2837,
+"prior": 0.39606310205221273
+},
+"VAL|C|0|-1": {
+"population": 44,
+"prior": 0.08349146110056926
+},
+"VAL|C|1|-1": {
+"population": 366,
+"prior": 0.6944971537001897
+},
+"VAL|C|2|-1": {
+"population": 117,
+"prior": 0.222011385199241
+},
+"VAL|E|0|-1": {
+"population": 1371,
+"prior": 0.08151495332659492
+},
+"VAL|E|1|-1": {
+"population": 12197,
+"prior": 0.7251917474285035
+},
+"VAL|E|2|-1": {
+"population": 3251,
+"prior": 0.1932932992449016
+},
+"VAL|H|0|-1": {
+"population": 815,
+"prior": 0.06892177589852008
+},
+"VAL|H|1|-1": {
+"population": 8969,
+"prior": 0.758477801268499
+},
+"VAL|H|2|-1": {
+"population": 2041,
+"prior": 0.17260042283298097
+}
+}
